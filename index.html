@@ -81,7 +81,7 @@ h1 em{font-style:normal;color:var(--soft)}
 .checks{list-style:none;display:flex;flex-direction:column;gap:12px}
 .checks li{display:grid;grid-template-columns:22px 1fr;gap:12px;font-size:16px;line-height:1.45}
 .checks li::before{content:"";width:20px;height:20px;border-radius:7px;background:var(--accent-soft);margin-top:2px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.5l3 3 6-7' fill='none' stroke='%23ff6a00' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
-.who{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.who{margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr);max-width:760px;gap:48px;align-items:center}
 .who .ph{aspect-ratio:1/1;max-width:460px}
 .who h3{font-weight:600;font-size:22px;letter-spacing:-.02em}
 .who p{margin-top:14px;font-size:17px}
@@ -279,7 +279,6 @@ footer{border-top:1px solid var(--line);background:#fff}
         <p>Ко мне приходят, когда живот и&nbsp;бока не&nbsp;уходят, когда хочется вернуть форму после перерыва и&nbsp;когда год ходишь в&nbsp;зал, а&nbsp;в&nbsp;зеркале всё то&nbsp;же самое.</p>
         <p class="mut">Сам сидел в&nbsp;офисе по&nbsp;12&nbsp;часов, так что тренировки встрою и&nbsp;в&nbsp;плотный график. Новички и&nbsp;те, кто давно не&nbsp;был в&nbsp;зале, со&nbsp;мной не&nbsp;теряются: технику ставлю с&nbsp;нуля и&nbsp;спокойно.</p>
       </div>
-      <div class="ph"><img src="img/gym.jpg" style="object-position:50% 8%" alt="Никита в зале" width="959" height="1280" loading="lazy"></div>
     </div>
   </div>
 </section>
@@ -328,25 +327,25 @@ footer{border-top:1px solid var(--line);background:#fff}
       <article class="case wc in">
         <div class="im"><img src="img/case1.jpg" alt="До и после: набор массы за 5&nbsp;месяцев" width="1280" height="635" loading="lazy"></div>
         <div class="tx">
-          <h3>Набор за&nbsp;5&nbsp;месяцев<small>слева старт, справа сейчас</small></h3>
-          <p>Пришёл худым и&nbsp;был уверен, что&nbsp;ест много. Когда посчитали, оказалось, что&nbsp;еды не&nbsp;хватало даже на&nbsp;то, чтобы держать вес.</p>
-          <p class="how"><b>Что сделали:</b> рассчитали рацион под&nbsp;набор и&nbsp;научились так&nbsp;питаться, чтобы был рост. Тренировки под&nbsp;график, каждую неделю чуть больше веса или повторов.</p>
+          <h3>Набор за&nbsp;5&nbsp;месяцев<small>был худым, стал заметным</small></h3>
+          <p>Был худым и&nbsp;стеснялся снимать футболку. Думал, что&nbsp;ест много, а&nbsp;по&nbsp;факту еды не&nbsp;хватало даже на&nbsp;то, чтобы держать вес.</p>
+          <p class="how"><b>Что сделали:</b> рассчитали рацион под&nbsp;набор и&nbsp;научились так&nbsp;питаться, чтобы был рост. Тренировки под&nbsp;его график, веса в&nbsp;упражнениях росли каждую неделю. Через 5&nbsp;месяцев появились грудь, руки и&nbsp;пресс.</p>
         </div>
       </article>
       <article class="case wc in">
         <div class="im"><img src="img/case2.jpg" alt="До и после: сброс жира за 4&nbsp;месяца" width="1280" height="831" loading="lazy"></div>
         <div class="tx">
-          <h3>Живот ушёл за&nbsp;4&nbsp;месяца<small>сухая грудь и&nbsp;пресс</small></h3>
-          <p>Худел без&nbsp;голодовок. Жир уходит от&nbsp;дефицита калорий, а&nbsp;не&nbsp;от&nbsp;того, насколько сильно себя мучаешь.</p>
-          <p class="how"><b>Что сделали:</b> рассчитали рацион с&nbsp;небольшим дефицитом и&nbsp;добавили силовые под&nbsp;график. Без тренировок человек просто худеет, а&nbsp;с&nbsp;ними тело становится рельефным.</p>
+          <h3>Живот ушёл за&nbsp;4&nbsp;месяца<small>грудь и&nbsp;пресс без&nbsp;голодовок</small></h3>
+          <p>Живот, грудь висит, футболки сидят плохо. Думал, что&nbsp;придётся сидеть на&nbsp;голодовках.</p>
+          <p class="how"><b>Что сделали:</b> рассчитали рацион с&nbsp;небольшим дефицитом, без&nbsp;голодовок и&nbsp;запретов. Силовые под&nbsp;график, чтобы уходил жир, а&nbsp;мышцы оставались. Живот ушёл, появились грудь и&nbsp;пресс.</p>
         </div>
       </article>
       <article class="case wc in">
         <div class="im"><img src="img/case3.jpg" alt="До и после: набор массы за 14&nbsp;месяцев" width="1280" height="876" loading="lazy"></div>
         <div class="tx">
           <h3>Набор за&nbsp;14&nbsp;месяцев<small>и&nbsp;при этом сухой</small></h3>
-          <p>Опыт в&nbsp;зале уже был, но прогресс встал. На этом этапе просто ходить на&nbsp;тренировки мало.</p>
-          <p class="how"><b>Что сделали:</b> рассчитали рацион под&nbsp;набор без&nbsp;лишнего жира. Каждый подход записываем и&nbsp;сравниваем с&nbsp;прошлым разом, чтобы нагрузка росла.</p>
+          <p>В зал ходил давно, но тело уже год не&nbsp;менялось. Знакомо всем, кто тренируется сам.</p>
+          <p class="how"><b>Что сделали:</b> рассчитали рацион под&nbsp;набор без&nbsp;лишнего жира. Каждый подход записываем и&nbsp;сравниваем с&nbsp;прошлым разом, поэтому нагрузка растёт, а&nbsp;вместе с&nbsp;ней мышцы.</p>
         </div>
       </article>
     </div>
@@ -357,32 +356,32 @@ footer{border-top:1px solid var(--line);background:#fff}
           <div class="im"><img src="img/w1.webp" alt="Клиентка: до и после, вид со спины" width="697" height="1000" loading="lazy"></div>
           <div class="tx">
             <h3>Талия за&nbsp;6&nbsp;месяцев<small>похудела и&nbsp;укрепила спину</small></h3>
-            <p>Многие девочки боятся качать спину и&nbsp;плечи, думают, что&nbsp;станут широкими. На деле всё наоборот.</p>
-            <p class="how"><b>Что сделали:</b> похудели на&nbsp;дефиците без&nbsp;голодовок и&nbsp;укрепили спину. Улучшилась осанка, и&nbsp;благодаря всему этому появилась талия.</p>
+            <p>Хотела похудеть и&nbsp;боялась качать спину и&nbsp;плечи: думала, что&nbsp;станет широкой.</p>
+            <p class="how"><b>Что сделали:</b> похудели на&nbsp;дефиците без&nbsp;голодовок и&nbsp;укрепили спину. Улучшилась осанка, и&nbsp;благодаря всему этому появилась талия. Фигура стала не&nbsp;шире, а&nbsp;женственнее.</p>
           </div>
         </article>
         <article class="case wc">
           <div class="im"><img src="img/w2.webp" alt="Клиентка: до и после, вид сбоку" width="728" height="750" loading="lazy"></div>
           <div class="tx">
-            <h3>Живот ушёл за&nbsp;5&nbsp;месяцев<small>без&nbsp;марафонов и&nbsp;детокса</small></h3>
+            <h3>Живот ушёл за&nbsp;5&nbsp;месяцев<small>без&nbsp;диет и&nbsp;срывов</small></h3>
             <p>До меня были диеты на&nbsp;твороге и&nbsp;гречке и&nbsp;постоянные срывы.</p>
-            <p class="how"><b>Что сделали:</b> рассчитали рацион, в&nbsp;котором осталась любимая еда, поэтому срывы прекратились. Плюс силовые под&nbsp;график, чтобы уходил жир, а&nbsp;мышцы оставались.</p>
+            <p class="how"><b>Что сделали:</b> рассчитали рацион, в&nbsp;котором осталась любимая еда, поэтому срывы прекратились. Тренировки под&nbsp;её график. Живот ушёл, и&nbsp;результат держится.</p>
           </div>
         </article>
         <article class="case wc">
           <div class="im"><img src="img/w3.webp" alt="Клиентка: до и после, вид сбоку" width="875" height="896" loading="lazy"></div>
           <div class="tx">
-            <h3>Живот и&nbsp;ягодицы за&nbsp;7&nbsp;месяцев<small>минус живот, плюс форма</small></h3>
-            <p>Раньше было кардио каждый день и&nbsp;страх перекачаться. Вес уходил, но форма не&nbsp;появлялась.</p>
-            <p class="how"><b>Что сделали:</b> кардио стало меньше, силовых на&nbsp;ноги и&nbsp;ягодицы больше, в&nbsp;рационе стало достаточно белка. Ушёл живот, появились ягодицы.</p>
+            <h3>Живот и&nbsp;ягодицы за&nbsp;7&nbsp;месяцев<small>без&nbsp;изнурительных тренировок</small></h3>
+            <p>Боялась силовых: думала, что&nbsp;будет тяжело и&nbsp;она перекачается.</p>
+            <p class="how"><b>Что сделали:</b> никакой кучи силовых. Грамотно наращивали мышцы там, где нужно, и&nbsp;разобрались с&nbsp;питанием. Ушёл живот, появились ягодицы, фигура стала подтянутой.</p>
           </div>
         </article>
         <article class="case wc">
           <div class="im"><img src="img/w4.webp" alt="Клиентка: до и после, ягодицы" width="576" height="435" loading="lazy"></div>
           <div class="tx">
             <h3>Ягодицы за&nbsp;8&nbsp;месяцев<small>форма, а&nbsp;не&nbsp;просто «подтянула»</small></h3>
-            <p>Несколько лет делала приседания с&nbsp;резинкой по&nbsp;видео из&nbsp;интернета. Ягодицам для&nbsp;роста нужен рабочий вес.</p>
-            <p class="how"><b>Что сделали:</b> сделали упор на&nbsp;ягодицы, каждый подход записываем, вес постепенно растёт. Рацион рассчитали так, чтобы мышцам хватало еды на&nbsp;рост.</p>
+            <p>Годами делала приседания с&nbsp;резинкой по&nbsp;видео из&nbsp;интернета, а&nbsp;ягодицы не&nbsp;росли.</p>
+            <p class="how"><b>Что сделали:</b> сделали упор на&nbsp;ягодицы и&nbsp;подобрали упражнения, которые реально их нагружают. Веса понемногу растут, рацион рассчитан так, чтобы мышцам хватало еды. Появилась форма, которую видно даже в&nbsp;джинсах.</p>
           </div>
         </article>
       </div>
@@ -395,7 +394,7 @@ footer{border-top:1px solid var(--line);background:#fff}
   <div class="wrap">
     <h2 class="h2 in">Что будет <em>на первой тренировке</em></h2>
     <p class="lead in">Это не&nbsp;экзамен и&nbsp;не&nbsp;«пробное занятие до&nbsp;седьмого пота». Час, после которого вы понимаете, что делать с&nbsp;телом и&nbsp;сколько это займёт.</p>
-    <div class="tr" style="grid-template-columns:minmax(0,1fr);max-width:760px">
+    <div class="tr">
       <div class="in">
         <ol class="steps">
           <li><div><h3>Разберём цель</h3><p>Что хотите видеть в&nbsp;зеркале и&nbsp;что мешало раньше. Без анкеты на&nbsp;сорок вопросов, просто поговорим.</p></div></li>
@@ -411,6 +410,7 @@ footer{border-top:1px solid var(--line);background:#fff}
           <p class="fine">С собой: форма, кроссовки, вода. Вход в&nbsp;клуб DDX оплачивается отдельно, на&nbsp;кассе клуба. Сертификат действует по&nbsp;записи до&nbsp;даты, указанной на&nbsp;карточке.</p>
         </div>
       </div>
+      <div class="ph in"><img src="img/biceps.jpg" alt="Никита в зале" width="960" height="1148" loading="lazy"><span class="tag">DDX «Технопарк»</span></div>
     </div>
   </div>
 </section>
